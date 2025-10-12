@@ -1,5 +1,5 @@
 <p align="center">
-   <img src="docs/banner.png" alt="Banner do Projeto" width="60%" height="20%" />
+   <img src="docs/banner.png" alt="Banner do Projeto" width="30%" height="5%" />
 </p>
 
 <h1 align="center">📱 Projeto React Native — Curso Udemy</h1>

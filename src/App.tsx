@@ -1,31 +1,59 @@
 import React from 'react';
-import { View, StyleSheet} from 'react-native';
-import Botao from './components/Botao';
+import { StyleSheet} from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import UsuariosLogado from './components/UsuariosLogado';
+// import Familia from './components/relacao/Familia';
+// import Membro from './components/relacao/Membro';
+// import ParImpar from './components/ParImpar';
+// import Diferenciar from './components/Diferenciar';
+// import ContadorV2 from './components/contador/ContadorV2';  
+// import Pai from './components/indireta/Pai';
+// import Contador from './components/Contador';
+// import Botao from './components/Botao';
 // import CompPadrao, { Comp1, Comp2 } from './components/Multi'; // importando componentes nomeados
-// // como usei o export default, posso escolher o nome que quiser
+
+//// como usei o export default, posso escolher o nome que quiser
 // import Primeiro from './components/Primeiro';
 // import MinMax from './components/MinMax';
 // import Titulo from './components/Titulo';
 
+// ############# FORMA DE FUNÇÃO #############
 // function App() {
 //     return <Primeiro />;
 // }
 // export default App;
 
-// É o mesmo fazer:
+// ############# FORMA DE ARROW FUNCTION #############
 const App = () => {
   return (
-    <View style={styles.App}>
-        <Botao />
-        {/* <Botao /> */} 
-        {/* <Titulo principal="dasdas" secundario="dadas" /> */}
-        {/* <MinMax min={3} max={20} />
-        <MinMax min={2} max={94} />
-        <CompPadrao />
-        <Comp1 />
-        <Comp2 />
-        <Primeiro /> */}
-    </View>
+    <SafeAreaView style={styles.App}>
+      <UsuariosLogado usuario={{ nome: 'Thay', email: 'tgc@gmail.com' }} />
+      <UsuariosLogado usuario={{ nome: 'Juh' }} />
+      <UsuariosLogado usuario={{ email: 'juh@gmail.com'}} />
+      <UsuariosLogado usuario={null}/>
+      <UsuariosLogado usuario={{}}/>
+
+      {/* <Familia>
+        <Membro nome="Thay" sobrenome="Gomes"/>
+        <Membro nome="Thay" sobrenome="Gomes"/>
+      </Familia>
+      <Familia>
+        <Membro nome="Juh" sobrenome="Oliveira"/>
+        <Membro nome="Juh" sobrenome="Gomes"/>
+      </Familia> */}
+      {/* <ParImpar num={2}/> */}
+      {/* <ContadorV2 />
+      <Contador inicial={100} passo={10} /> */}
+      {/* <Botao />  */}
+      {/* <Botao />  */}
+      {/* <Titulo principal="dasdas" secundario="dadas" /> */}
+      {/* <MinMax min={3} max={20} />
+      <MinMax min={2} max={94} /> */}
+      {/* <CompPadrao />
+      <Comp1 />
+      <Comp2 /> */}
+      {/*<Primeiro /> */}
+    </SafeAreaView>
   );
 };
 

@@ -1,0 +1,26 @@
+{
+  "Componente React Native TypeScript": {
+    "prefix": "meucomp",
+    "body": [
+		"import React from 'react';",
+		"import { Text } from 'react-native';",
+		"import Estilos from './Estilos';",
+		"",
+		"type Props = {",
+		"  // exemplo: texto?: string;",
+		"};",
+		"",
+		"const ${1:MeuComponente} = (props: Props) => {",
+		"  return (",
+		"    <Text style={Estilos.textG}>",
+		"      ${2:Olá, mundo!}",
+		"       {props.texto}",
+		"    </Text>",
+		"  );",
+		"};",
+		"",
+		"export default ${1:MeuComponente};"
+    ],
+    "description": "Cria um componente React Native com TypeScript"
+  }
+}

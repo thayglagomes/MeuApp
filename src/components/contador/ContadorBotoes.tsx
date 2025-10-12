@@ -1,0 +1,23 @@
+import React from 'react';
+import { View, Button, StyleSheet } from 'react-native';
+
+type Props = {
+    inc: () => void;
+    dec: () => void;
+};
+
+
+export default function ContadorBotoes (props: Props) {
+  return (
+    <View style={style.Botoes}> 
+      <Button title="+" onPress={props.inc} />
+      <Button title="+" onPress={props.dec} />
+    </View>
+  );
+};
+
+const style = StyleSheet.create({
+    Botoes: {
+        flexDirection: 'row', 
+        padding: 10,
+    }})

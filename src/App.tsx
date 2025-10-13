@@ -1,7 +1,8 @@
 import React from 'react';
 import { StyleSheet} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import UsuariosLogado from './components/UsuariosLogado';
+import ListaProdutosV2 from './produtos/ListaProdutosV2';
+// import UsuariosLogado from './components/UsuariosLogado';
 // import Familia from './components/relacao/Familia';
 // import Membro from './components/relacao/Membro';
 // import ParImpar from './components/ParImpar';
@@ -27,12 +28,12 @@ import UsuariosLogado from './components/UsuariosLogado';
 const App = () => {
   return (
     <SafeAreaView style={styles.App}>
-      <UsuariosLogado usuario={{ nome: 'Thay', email: 'tgc@gmail.com' }} />
+      <ListaProdutosV2 />
+      {/* <UsuariosLogado usuario={{ nome: 'Thay', email: 'tgc@gmail.com' }} />
       <UsuariosLogado usuario={{ nome: 'Juh' }} />
       <UsuariosLogado usuario={{ email: 'juh@gmail.com'}} />
       <UsuariosLogado usuario={null}/>
-      <UsuariosLogado usuario={{}}/>
-
+      <UsuariosLogado usuario={{}}/> */}
       {/* <Familia>
         <Membro nome="Thay" sobrenome="Gomes"/>
         <Membro nome="Thay" sobrenome="Gomes"/>
